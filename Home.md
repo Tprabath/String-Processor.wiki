@@ -158,8 +158,8 @@ export enum PLACEHOLDERS {
 ```
 ## Documentation
 
-- Repository root: [README](.`README.md`)
-- TypeScript implementation: [TypeScript README](.`README.md`)
+- Repository root: [README](https://github.com/Tprabath/String-Processor)
+- TypeScript implementation: [TypeScript README](https://github.com/Tprabath/String-Processor/tree/main/TypeScript)
 
 ## License
 
